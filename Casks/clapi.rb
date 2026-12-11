@@ -1,6 +1,6 @@
 cask "clapi" do
-  version "1.1.0"
-  sha256 "4273024b175a02524859d1a4a8e84ecdf51ad38a064832c02b21e0e806d6152f"
+  version "1.1.1"
+  sha256 "153c5b8b2d58de2982f49d27be9654ee808815932cb981248b50d8cd51529b67"
 
   url "https://github.com/MakeForge/Clapi-Desktop/releases/download/v#{version}/Clapi-#{version}-macos-arm64.dmg"
   name "Clapi"
