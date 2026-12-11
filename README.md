@@ -4,7 +4,7 @@ Official Homebrew tap for [MakeForge](https://github.com/MakeForge) applications
 
 ## Clapi
 
-[Clapi](https://github.com/MakeForge/Clapi) is an open-source multi-protocol (HTTP, GraphQL, WebSocket, gRPC, RabbitMQ, MCP, SSE) desktop API client.
+[Clapi](https://github.com/MakeForge/Clapi-Desktop) is an open-source multi-protocol (HTTP, GraphQL, WebSocket, gRPC, RabbitMQ, MCP, SSE) desktop API client.
 
 ### Install (macOS Apple Silicon `arm64`)
 
